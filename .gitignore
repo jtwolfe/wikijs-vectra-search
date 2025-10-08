@@ -1,0 +1,24 @@
+# Node
+node_modules/
+.npm/
+.pnpm-store/
+*.log
+logs/
+*.tmp
+*.swp
+.DS_Store
+.env
+.env.*
+dist/
+build/
+coverage/
+.cache/
+.tmp/
+# Editor
+.vscode/
+.idea/
+# OS
+Thumbs.db
+# Node lock files (keep one)
+yarn.lock
+pnpm-lock.yaml

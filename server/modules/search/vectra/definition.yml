@@ -1,0 +1,12 @@
+key: vectra
+title: Vectra Vector Search
+description: Local vector search with embeddings using Vectra database and embeddings.js
+props:
+  indexPath:
+    type: string
+    default: './vectra-index'
+    description: Path to the Vectra index directory
+  model:
+    type: string
+    default: 'Xenova/all-MiniLM-L6-v2'
+    description: Hugging Face model name for text embeddings
