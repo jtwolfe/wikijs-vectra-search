@@ -11,6 +11,8 @@ services:
     restart: unless-stopped
     volumes:
       - db-data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
 
   wiki:
     image: ghcr.io/jtwolfe/wiki:v2.5.308-vectra.4 
